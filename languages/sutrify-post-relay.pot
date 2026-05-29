@@ -1,0 +1,516 @@
+# Translation template for Post Relay.
+# Copyright (C) 2026 Aayush Shrestha
+# This file is distributed under the same license as the Post Relay plugin.
+# Aayush Shrestha <aayush.shrestha@outside.studio>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Post Relay 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/post-relay-wp\n"
+"POT-Creation-Date: 2026-05-28\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: xgettext 1.0\n"
+"X-Domain: post-relay-wp\n"
+
+#: includes/class-post-relay-admin.php:44
+msgid "Post Relay"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:87
+msgid "Insufficient permissions to view this resource."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:93
+msgid "Plugin settings secured & updated successfully."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:174
+#: includes/class-post-relay-admin.php:200
+#: includes/class-post-relay-admin.php:219
+#: includes/class-post-relay-admin.php:235
+#: includes/class-post-relay-admin.php:250
+#: includes/class-post-relay-admin.php:261
+msgid "Unauthorized permission action."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:182
+msgid "Missing connection parameter fields."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:209
+#: includes/class-post-relay-api.php:374
+msgid "Failed to dispatch post payload."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:310
+msgid "REST API Sync:"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:313
+#, php-format
+msgid "Synced (ID: %d)"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:315
+msgid "Not Synced"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:322
+msgid "Sync Now"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:334
+msgid "Insufficient permissions to perform this action."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:339
+msgid "Invalid Post ID."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:346
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-post-relay-admin.php:380
+msgid "Settings"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:392
+msgid "Post successfully synchronized with remote target REST API!"
+msgstr ""
+
+#: includes/class-post-relay-admin.php:394
+msgid "REST API Synchronization failed. Please review the Post Relay error logs."
+msgstr ""
+
+#: includes/class-post-relay-api.php:315
+msgid "Target URL must use HTTPS and point to a publicly reachable host."
+msgstr ""
+
+#: includes/class-post-relay-api.php:343
+msgid "Authentication failed. Please verify Application Username and Password."
+msgstr ""
+
+#: includes/class-post-relay-api.php:346
+#, php-format
+msgid "Target returned HTTP Code %d"
+msgstr ""
+
+#: includes/class-post-relay-api.php:358
+msgid "Log entry not found."
+msgstr ""
+
+#: includes/class-post-relay-api.php:364
+msgid "Original source post no longer exists."
+msgstr ""
+
+#: includes/class-post-relay-api.php:372
+#, php-format
+msgid "Failed: %s"
+msgstr ""
+
+#: includes/class-post-relay-logger.php:128
+#: includes/class-post-relay-logger.php:132
+msgid "Unauthorized credential access attempts recorded."
+msgstr ""
+
+#: includes/class-post-relay-queue.php:21
+msgid "Every 5 Minutes"
+msgstr ""
+
+#: views/admin-settings-page.php:23
+msgid "Target Configured"
+msgstr ""
+
+#: views/admin-settings-page.php:29
+msgid "Not Configured"
+msgstr ""
+
+#: views/admin-settings-page.php:33
+msgid "Network Active"
+msgstr ""
+
+#: views/admin-settings-page.php:41
+msgid "Connection"
+msgstr ""
+
+#: views/admin-settings-page.php:42
+msgid "Post Type Mapping"
+msgstr ""
+
+#: views/admin-settings-page.php:43
+msgid "Sync Rules"
+msgstr ""
+
+#: views/admin-settings-page.php:44
+msgid "Sync Logs"
+msgstr ""
+
+#: views/admin-settings-page.php:45
+msgid "Bulk Sync"
+msgstr ""
+
+#: views/admin-settings-page.php:60
+msgid "Syncing to:"
+msgstr ""
+
+#: views/admin-settings-page.php:61
+#, php-format
+msgid "User: %s"
+msgstr ""
+
+#: views/admin-settings-page.php:66
+msgid "No target site configured yet. Fill in the fields below and save to get started."
+msgstr ""
+
+#: views/admin-settings-page.php:71
+msgid "Target Site URL"
+msgstr ""
+
+#: views/admin-settings-page.php:73
+msgid "Must be HTTPS. The root URL of the remote WordPress installation."
+msgstr ""
+
+#: views/admin-settings-page.php:77
+msgid "Application Username"
+msgstr ""
+
+#: views/admin-settings-page.php:79
+msgid "WordPress login username on the remote target site."
+msgstr ""
+
+#: views/admin-settings-page.php:83
+msgid "Application Password"
+msgstr ""
+
+#: views/admin-settings-page.php:86
+msgid "••••••••••• (saved — leave blank to keep)"
+msgstr ""
+
+#: views/admin-settings-page.php:88
+msgid "Show"
+msgstr ""
+
+#: views/admin-settings-page.php:90
+msgid "Generate via: Target Site → Users → Profile → Application Passwords. Leave blank to keep the current saved password."
+msgstr ""
+
+#: views/admin-settings-page.php:94
+msgid "Request Timeout (seconds)"
+msgstr ""
+
+#: views/admin-settings-page.php:96
+msgid "Allowed range: 5–120 seconds. Default: 15."
+msgstr ""
+
+#: views/admin-settings-page.php:103
+msgid "Allow non-HTTPS / local URLs"
+msgstr ""
+
+#: views/admin-settings-page.php:104
+msgid "Skips HTTPS enforcement and private IP blocking. Enable for local development only."
+msgstr ""
+
+#: views/admin-settings-page.php:112
+msgid "Test Connection"
+msgstr ""
+
+#: views/admin-settings-page.php:125
+msgid "Map each local post type to the corresponding post type slug registered on the remote site. The target slug must exactly match the CPT key on the remote WordPress installation."
+msgstr ""
+
+#: views/admin-settings-page.php:131
+msgid "Source (This Site)"
+msgstr ""
+
+#: views/admin-settings-page.php:132
+msgid "Target Slug (Remote Site)"
+msgstr ""
+
+#: views/admin-settings-page.php:133
+msgid "Remove"
+msgstr ""
+
+#: views/admin-settings-page.php:155 views/admin-settings-page.php:182
+msgid "✕ Remove"
+msgstr ""
+
+#: views/admin-settings-page.php:164
+msgid "Add Mapping Rule"
+msgstr ""
+
+#: views/admin-settings-page.php:197
+msgid "Trigger Sync on Post Status"
+msgstr ""
+
+#: views/admin-settings-page.php:199
+msgid "A sync is dispatched whenever a post transitions into one of the selected statuses."
+msgstr ""
+
+#: views/admin-settings-page.php:203
+msgid "Published"
+msgstr ""
+
+#: views/admin-settings-page.php:203
+msgid "Sync when a post is published or re-published."
+msgstr ""
+
+#: views/admin-settings-page.php:207
+msgid "Draft"
+msgstr ""
+
+#: views/admin-settings-page.php:207
+msgid "Sync when a post is saved as a draft."
+msgstr ""
+
+#: views/admin-settings-page.php:211
+msgid "Pending Review"
+msgstr ""
+
+#: views/admin-settings-page.php:211
+msgid "Sync when a post is submitted for review."
+msgstr ""
+
+#: views/admin-settings-page.php:215
+msgid "Private"
+msgstr ""
+
+#: views/admin-settings-page.php:215
+msgid "Sync when a post is set to private visibility."
+msgstr ""
+
+#: views/admin-settings-page.php:219
+msgid "Trashed"
+msgstr ""
+
+#: views/admin-settings-page.php:219
+msgid "Sync when a post is moved to the trash."
+msgstr ""
+
+#: views/admin-settings-page.php:228
+msgid "Content Update Sync"
+msgstr ""
+
+#: views/admin-settings-page.php:230
+msgid "Controls whether editing an already-synced post automatically pushes changes to the remote site."
+msgstr ""
+
+#: views/admin-settings-page.php:235
+msgid "Auto-sync on Content Update"
+msgstr ""
+
+#: views/admin-settings-page.php:236
+msgid "Whenever a post's title, content, excerpt, or slug is saved — without a status change — the update is automatically pushed to the remote target."
+msgstr ""
+
+#: views/admin-settings-page.php:246
+msgid "Delete & Retry Behavior"
+msgstr ""
+
+#: views/admin-settings-page.php:251
+msgid "Sync Deletions"
+msgstr ""
+
+#: views/admin-settings-page.php:251
+msgid "Permanently delete the remote post when the local post is deleted."
+msgstr ""
+
+#: views/admin-settings-page.php:255
+msgid "Auto-retry Failed Syncs"
+msgstr ""
+
+#: views/admin-settings-page.php:255
+msgid "Failed syncs are automatically retried every 5 minutes via WP-Cron."
+msgstr ""
+
+#: views/admin-settings-page.php:259
+msgid "Max retries per failure:"
+msgstr ""
+
+#: views/admin-settings-page.php:261
+msgid "1 – 10"
+msgstr ""
+
+#: views/admin-settings-page.php:268
+msgid "Save Settings"
+msgstr ""
+
+#: views/admin-settings-page.php:271
+msgid "Credentials are encrypted with AES-256-CBC before storage."
+msgstr ""
+
+#: views/admin-settings-page.php:284
+msgid "Total Syncs"
+msgstr ""
+
+#: views/admin-settings-page.php:288
+msgid "Successful"
+msgstr ""
+
+#: views/admin-settings-page.php:292
+msgid "Failed"
+msgstr ""
+
+#: views/admin-settings-page.php:298
+msgid "Filter:"
+msgstr ""
+
+#: views/admin-settings-page.php:300
+msgid "All Statuses"
+msgstr ""
+
+#: views/admin-settings-page.php:301
+msgid "Success Only"
+msgstr ""
+
+#: views/admin-settings-page.php:302
+msgid "Failed Only"
+msgstr ""
+
+#: views/admin-settings-page.php:308
+msgid "Export CSV"
+msgstr ""
+
+#: views/admin-settings-page.php:312
+msgid "Clear only failed records?"
+msgstr ""
+
+#: views/admin-settings-page.php:313
+msgid "Clear Failed"
+msgstr ""
+
+#: views/admin-settings-page.php:317
+msgid "Delete ALL sync log records? This cannot be undone."
+msgstr ""
+
+#: views/admin-settings-page.php:318
+msgid "Clear All"
+msgstr ""
+
+#: views/admin-settings-page.php:326
+msgid "ID"
+msgstr ""
+
+#: views/admin-settings-page.php:327
+msgid "Timestamp"
+msgstr ""
+
+#: views/admin-settings-page.php:328
+msgid "Action"
+msgstr ""
+
+#: views/admin-settings-page.php:329
+msgid "Post"
+msgstr ""
+
+#: views/admin-settings-page.php:330
+msgid "Target Type"
+msgstr ""
+
+#: views/admin-settings-page.php:331
+msgid "Status"
+msgstr ""
+
+#: views/admin-settings-page.php:332
+msgid "HTTP"
+msgstr ""
+
+#: views/admin-settings-page.php:333
+msgid "Actions"
+msgstr ""
+
+#: views/admin-settings-page.php:341
+msgid "No sync log entries found."
+msgstr ""
+
+#: views/admin-settings-page.php:360
+#, php-format
+msgid "%d attempts"
+msgstr ""
+
+#: views/admin-settings-page.php:369
+msgid "Inspect"
+msgstr ""
+
+#: views/admin-settings-page.php:374
+msgid "Retry"
+msgstr ""
+
+#: views/admin-settings-page.php:388
+#, php-format
+msgid "%s transaction"
+msgid_plural "%s transactions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin-settings-page.php:395
+msgid "of"
+msgstr ""
+
+#: views/admin-settings-page.php:414
+msgid "Bulk sync pushes existing posts to the remote site in batches of 3. Use this for initial migrations or to re-sync a content type after changing mapping rules."
+msgstr ""
+
+#: views/admin-settings-page.php:422
+msgid "Select content to sync"
+msgstr ""
+
+#: views/admin-settings-page.php:424
+msgid "Post Type"
+msgstr ""
+
+#: views/admin-settings-page.php:432
+msgid "Post Status"
+msgstr ""
+
+#: views/admin-settings-page.php:434
+msgid "Any Status"
+msgstr ""
+
+#: views/admin-settings-page.php:435
+msgid "Published Only"
+msgstr ""
+
+#: views/admin-settings-page.php:436
+msgid "Drafts Only"
+msgstr ""
+
+#: views/admin-settings-page.php:445
+msgid "Preview matching records"
+msgstr ""
+
+#: views/admin-settings-page.php:446
+msgid "Preview Match Count"
+msgstr ""
+
+#: views/admin-settings-page.php:454
+msgid "Start the sync"
+msgstr ""
+
+#: views/admin-settings-page.php:455
+msgid "Start Bulk Sync"
+msgstr ""
+
+#: views/admin-settings-page.php:458
+msgid "Sync in progress…"
+msgstr ""
+
+#: views/admin-settings-page.php:481
+msgid "Payload Inspector"
+msgstr ""
+
+#: views/admin-settings-page.php:486
+msgid "Dispatched Payload"
+msgstr ""
+
+#: views/admin-settings-page.php:492
+msgid "Target Response"
+msgstr ""
