@@ -2,9 +2,9 @@
 Contributors: aayushshrestha
 Tags: rest-api, sync, multisite, content, export
 Requires at least: 6.2
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,9 @@ Yes. When the plugin is deleted through the WordPress admin, it removes the encr
 5. Bulk sync tab — retroactively push existing posts with a progress bar.
 
 == Changelog ==
+
+= 1.0.1 =
+* Tested up to WordPress 7.2.
 
 = 1.0.0 =
 * Initial release.

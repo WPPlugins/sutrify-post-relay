@@ -3,7 +3,7 @@
  * Plugin Name: Sutrify Post Relay
  * Plugin URI: https://wordpress.org/plugins/sutrify-post-relay/
  * Description: Automatically pushes posts from one WordPress site to another via secure REST API with AES-256-CBC database encryption, transaction log, and multisite compatibility.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Aayush Shrestha
  * Author URI: https://profiles.wordpress.org/aayushshrestha/
  * License: GPL-2.0-or-later
